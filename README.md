@@ -24,11 +24,16 @@ Raspberry Pi. En español y en inglés.
 - **Fichas de mascotas:** foto (la encuadras al subirla), animal (perro, gato, conejo, hurón, pájaro, loro,
   roedores, reptiles, peces, caballos, cerdos, cabras…), raza, color y señas, sexo, tamaño, edad,
   microchip, cómo es, salud y una **segunda persona de contacto** opcional.
-- **Registro público** de todas las mascotas (foto, nombre y raza) y **lista de perdidas con mapa**.
+- **Registro privado:** las fichas solo las ves tú. En público solo salen las mascotas **perdidas** (lista con
+  mapa) y las de **adopción**, además del contador de mascotas registradas.
 - **Placa con QR:** al escanearla se abre su ficha. Quien la encuentra te manda un **aviso** (con su
   teléfono y dónde está, si quiere) y te llega a la pestaña **«Avisos»**, sin ver tus datos.
 - **¿Se ha perdido?** Márcala como perdida, señala en el mapa dónde se perdió (aproximado, unos 100 m) y
-  sale en la lista pública, con botón para abrirlo en Google Maps.
+  sale en la lista pública, con botón para abrirlo en Google Maps. Desde la ficha, un botón **«Se ha perdido»** lo hace en un toque.
+- **«📍 Lo he visto aquí»:** cualquiera, sin cuenta, marca en el mapa de una mascota perdida dónde y cuándo la ha
+  visto. Sale en un mapa y una lista con la hora, y a la familia le llega un aviso. No se guarda quién lo apunta.
+- **Localizador Google (Find Hub) o Apple (AirTag):** si tu mascota lleva uno, pones su última posición y sale en la
+  ficha. El botón **«📡 Abrir mi localizador»** (solo lo ves tú) abre la app de Google o de Apple.
 - **Cartel «Se busca»** con «SE BUSCA · PERDIDO/PERDIDA» arriba, en **PDF A4** (con tiras recortables) o
   en imagen para redes, con foto, datos, recompensa y QR.
 - **Compartir el aviso** en Facebook, WhatsApp, Telegram, X o por correo, con el **anuncio ya escrito** y un botón
@@ -51,6 +56,7 @@ Raspberry Pi. En español y en inglés.
   y su propio **bot de Telegram** (avisos con foto y botones para aprobar). Mira abajo qué puede hacer y qué no.
 - **App solo para Android** (móviles y tablets Android; en iPhone o iPad se usa la web y se puede guardar en la pantalla de inicio): una APK firmada que abre tu servidor, avisa cuando hay versión nueva y te deja
   elegir el servidor. Se descarga [aquí](https://github.com/iaonlineapps/mascotaspanel/raw/main/android/dist/MascotasPanel.apk).
+- **Novedades:** después de cada actualización sale una ventana con lo nuevo, la versión más nueva arriba.
 - **Apariencia:** claro u oscuro, 8 colores y fondo con patitas y huesos. **Español de España e inglés.**
 - Se ve bien en **móvil, tablet y ordenador**. Menú de cuenta con ajustes y cambio rápido de usuario.
 
@@ -65,6 +71,20 @@ Raspberry Pi. En español y en inglés.
 | Panel de control del administrador | Ficha de un animal en adopción (móvil) |
 |---|---|
 | ![Panel de control](docs/capturas/panel-admin.png) | <img src="docs/capturas/adopcion-movil.png" width="300" alt="Ficha en adopción"> |
+
+### Lo más nuevo
+
+| Botón «Se ha perdido» en tus mascotas | «Lo he visto aquí» y el localizador (móvil) |
+|---|---|
+| ![Se ha perdido](docs/capturas/se-ha-perdido.png) | <img src="docs/capturas/lo-han-visto.png" width="300" alt="Por dónde lo han visto"> |
+
+| Asociaciones y protectoras verificadas | Apuntar un pipicán con el enlace de Google Maps |
+|---|---|
+| ![Asociaciones](docs/capturas/asociaciones.png) | <img src="docs/capturas/buscar-pipican.png" width="300" alt="Apuntar un pipicán"> |
+
+| Atajos del administrador (móvil, modo oscuro) | Novedades al actualizar |
+|---|---|
+| <img src="docs/capturas/admin-atajos.png" width="300" alt="Atajos del administrador"> | <img src="docs/capturas/novedades.png" width="300" alt="Novedades"> |
 
 ### Más capturas
 
